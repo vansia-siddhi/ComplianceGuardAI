@@ -1,0 +1,71 @@
+{
+  "url": "https://www.wix.com/blog/corporate-websites",
+  "scan_id": "20260623_162921",
+  "timestamp": "2026-06-23T16:29:21.119171",
+  "overall_score": 85.2,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 100,
+      "issues": []
+    },
+    "accessibility": {
+      "score": 76,
+      "issues": [
+        {
+          "type": "accessibility",
+          "severity": "high",
+          "message": "8 images missing alt text",
+          "category": "accessibility"
+        }
+      ]
+    },
+    "legal": {
+      "score": 85,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "No GDPR/CCPA compliance references found",
+          "category": "legal"
+        }
+      ]
+    },
+    "security": {
+      "score": 80,
+      "issues": [
+        {
+          "type": "security",
+          "severity": "medium",
+          "message": "Missing security headers: X-Frame-Options, X-XSS-Protection",
+          "category": "security"
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "type": "accessibility",
+      "severity": "high",
+      "message": "8 images missing alt text",
+      "category": "accessibility"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "No GDPR/CCPA compliance references found",
+      "category": "legal"
+    },
+    {
+      "type": "security",
+      "severity": "medium",
+      "message": "Missing security headers: X-Frame-Options, X-XSS-Protection",
+      "category": "security"
+    }
+  ],
+  "recommendations": [],
+  "total_issues": 3,
+  "high_priority": 1,
+  "medium_priority": 2,
+  "low_priority": 0
+}

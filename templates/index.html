@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComplianceGuard AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>ComplianceGuard AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="active"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/compliance"><i class="fas fa-check-circle"></i> Compliance</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>AI-Powered Compliance Monitoring</h1>
+        <p>Automatically scan websites for GDPR, WCAG, and legal compliance issues</p>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Sites Scanned</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">95%</span>
+                <span class="stat-label">Compliance Rate</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Monitoring</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Scan Section -->
+<section class="scan-section">
+    <div class="container">
+        <h2>Scan Your Website</h2>
+        <div class="scan-box">
+            <input type="url" id="scanUrl" placeholder="Enter website URL (e.g., https://example.com)" class="scan-input">
+            <button onclick="startScan()" class="scan-btn">
+                <i class="fas fa-search"></i> Scan Now
+            </button>
+        </div>
+        <div id="scanStatus" class="scan-status"></div>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <div class="container">
+        <h2>Compliance Checks</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <i class="fas fa-lock"></i>
+                <h3>GDPR Compliance</h3>
+                <p>Check data protection compliance, privacy policies, and user consent mechanisms</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-universal-access"></i>
+                <h3>WCAG Accessibility</h3>
+                <p>Ensure your website meets WCAG 2.1 accessibility standards</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-file-contract"></i>
+                <h3>Legal Compliance</h3>
+                <p>Review terms of service, privacy policies, and legal disclaimers</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-virus"></i>
+                <h3>Security Compliance</h3>
+                <p>Check SSL certificates, security headers, and best practices</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2024 ComplianceGuard AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    function startScan() {
+        const url = document.getElementById('scanUrl').value;
+        if (!url) {
+            alert('Please enter a valid URL');
+            return;
+        }
+
+        const statusDiv = document.getElementById('scanStatus');
+        statusDiv.innerHTML = '<div class="scanning"><i class="fas fa-spinner fa-spin"></i> Scanning website...</div>';
+        statusDiv.className = 'scan-status active';
+
+        fetch('/api/scan', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ url: url })
+        })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    statusDiv.innerHTML = `<div class="error">Error: ${data.error}</div>`;
+                    return;
+                }
+
+                statusDiv.innerHTML = `
+                    <div class="success">
+                        <i class="fas fa-check-circle"></i>
+                        Scan completed! Score: ${data.results.overall_score}%
+                        <br>
+                        <a href="/report/${data.report_id}" class="btn-small">View Report</a>
+                        <a href="/api/export-pdf/${data.report_id}" class="btn-small">Download PDF</a>
+                    </div>
+                `;
+            })
+            .catch(error => {
+                statusDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+            });
+    }
+</script>
+</body>
+</html>

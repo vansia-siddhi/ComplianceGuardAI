@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance Check - ComplianceGuard AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>ComplianceGuard AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/compliance" class="active"><i class="fas fa-check-circle"></i> Compliance</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Compliance Check Content -->
+<section class="compliance-page">
+    <div class="container">
+        <h1>Compliance Check</h1>
+        <p class="subtitle">Check your website against major compliance standards</p>
+
+        <!-- Quick Scan -->
+        <div class="scan-box">
+            <input type="url" id="complianceUrl" placeholder="Enter website URL to check compliance..." class="scan-input">
+            <button onclick="runComplianceCheck()" class="scan-btn">
+                <i class="fas fa-search"></i> Check Compliance
+            </button>
+        </div>
+
+        <!-- Compliance Categories -->
+        <div class="compliance-categories">
+            <div class="category-card" onclick="runCheck('gdpr')">
+                <i class="fas fa-lock"></i>
+                <h3>GDPR</h3>
+                <p>Data Protection & Privacy</p>
+                <span class="badge" id="gdprStatus">Not Checked</span>
+            </div>
+            <div class="category-card" onclick="runCheck('wcag')">
+                <i class="fas fa-universal-access"></i>
+                <h3>WCAG</h3>
+                <p>Accessibility Standards</p>
+                <span class="badge" id="wcagStatus">Not Checked</span>
+            </div>
+            <div class="category-card" onclick="runCheck('policy')">
+                <i class="fas fa-file-contract"></i>
+                <h3>Policy Analysis</h3>
+                <p>Privacy Policy Review</p>
+                <span class="badge" id="policyStatus">Not Checked</span>
+            </div>
+            <div class="category-card" onclick="runCheck('security')">
+                <i class="fas fa-shield-virus"></i>
+                <h3>Security</h3>
+                <p>SSL & Security Headers</p>
+                <span class="badge" id="securityStatus">Not Checked</span>
+            </div>
+        </div>
+
+        <!-- Results Container -->
+        <div id="complianceResults" style="display: none;">
+            <h2>Compliance Results</h2>
+            <div id="resultsContent"></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 ComplianceGuard AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    let currentUrl = '';
+
+    function runComplianceCheck() {
+        const url = document.getElementById('complianceUrl').value;
+        if (!url) {
+            alert('Please enter a valid URL');
+            return;
+        }
+        currentUrl = url;
+        runCheck('all');
+    }
+
+    async function runCheck(type) {
+        const url = document.getElementById('complianceUrl').value || currentUrl;
+        if (!url) {
+            alert('Please enter a URL first');
+            return;
+        }
+
+        const resultsDiv = document.getElementById('complianceResults');
+        const contentDiv = document.getElementById('resultsContent');
+
+        resultsDiv.style.display = 'block';
+        contentDiv.innerHTML = '<div class="scanning"><i class="fas fa-spinner fa-spin"></i> Checking compliance...</div>';
+
+        try {
+            let endpoint = '/api/scan';
+            let payload = { url: url };
+
+            if (type === 'gdpr') {
+                endpoint = '/api/gdpr';
+            } else if (type === 'wcag') {
+                endpoint = '/api/wcag';
+            } else if (type === 'policy') {
+                endpoint = '/api/policy';
+            }
+
+            const response = await fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                contentDiv.innerHTML = `<div class="error">Error: ${data.error}</div>`;
+                return;
+            }
+
+            displayResults(data, type);
+
+        } catch (error) {
+            contentDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+        }
+    }
+
+    function displayResults(data, type) {
+        const contentDiv = document.getElementById('resultsContent');
+
+        if (type === 'all' || type === 'scan') {
+            // Full scan results
+            const results = data.results || data;
+            const score = results.overall_score || 0;
+            const scoreColor = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+
+            let html = `
+                    <div class="result-summary">
+                        <div class="score-display" style="border-color: ${scoreColor};">
+                            <span class="score-number" style="color: ${scoreColor};">${score}%</span>
+                            <span class="score-label">Overall Compliance</span>
+                        </div>
+                        <div class="score-details">
+                            <div class="detail-item">
+                                <span class="detail-label">URL</span>
+                                <span class="detail-value"><a href="${results.url}" target="_blank">${results.url}</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Status</span>
+                                <span class="detail-value" style="color: ${scoreColor};">
+                                    ${score >= 80 ? '✅ Compliant' : score >= 60 ? '⚠️ Partially Compliant' : '❌ Non-Compliant'}
+                                </span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Issues Found</span>
+                                <span class="detail-value">${results.issues ? results.issues.length : 0}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+            // Category scores
+            if (results.categories) {
+                html += `<h3>Category Scores</h3><div class="category-scores">`;
+                for (const [key, value] of Object.entries(results.categories)) {
+                    const catScore = value.score || 0;
+                    const catColor = catScore >= 80 ? '#27ae60' : catScore >= 60 ? '#f39c12' : '#e74c3c';
+                    html += `
+                            <div class="category-score">
+                                <span class="cat-name">${key.charAt(0).toUpperCase() + key.slice(1)}</span>
+                                <div class="cat-bar">
+                                    <div class="cat-fill" style="width: ${catScore}%; background: ${catColor};"></div>
+                                </div>
+                                <span class="cat-score" style="color: ${catColor};">${catScore}%</span>
+                            </div>
+                        `;
+                }
+                html += `</div>`;
+            }
+
+            // Recommendations
+            if (results.recommendations && results.recommendations.length > 0) {
+                html += `<h3>Recommendations</h3><ul class="recommendations">`;
+                results.recommendations.forEach(rec => {
+                    const priority = rec.priority || 'low';
+                    const icon = priority === 'high' ? '🔴' : priority === 'medium' ? '🟡' : '🟢';
+                    html += `<li><span class="rec-priority ${priority}">${icon}</span> ${rec.message}</li>`;
+                });
+                html += `</ul>`;
+            }
+
+            // Report actions
+            if (results.scan_id) {
+                html += `
+                        <div class="report-actions">
+                            <a href="/api/export-pdf/${results.scan_id}" class="btn-primary">
+                                <i class="fas fa-file-pdf"></i> Download PDF Report
+                            </a>
+                        </div>
+                    `;
+            }
+
+            contentDiv.innerHTML = html;
+        } else {
+            // Individual check results
+            const results = data.results || data;
+            const score = results.score || 0;
+            const status = results.overall_status || (score >= 80 ? 'compliant' : score >= 60 ? 'partially_compliant' : 'non_compliant');
+
+            let html = `
+                    <div class="result-summary">
+                        <h3>${type.toUpperCase()} Compliance Check</h3>
+                        <div class="status-display">
+                            <span class="status-icon">${status === 'compliant' ? '✅' : status === 'partially_compliant' ? '⚠️' : '❌'}</span>
+                            <span class="status-text">${status.replace('_', ' ').toUpperCase()}</span>
+                            <span class="score-text">Score: ${score}%</span>
+                        </div>
+                    </div>
+                `;
+
+            if (results.issues && results.issues.length > 0) {
+                html += `<h4>Issues Found</h4><ul class="issues-list">`;
+                results.issues.forEach(issue => {
+                    const severity = issue.severity || 'low';
+                    const icon = severity === 'high' ? '🔴' : severity === 'medium' ? '🟡' : '🟢';
+                    html += `<li><span class="issue-severity ${severity}">${icon}</span> ${issue.message || issue.description || JSON.stringify(issue)}</li>`;
+                });
+                html += `</ul>`;
+            } else {
+                html += `<p style="color: #27ae60; padding: 20px;">✅ All checks passed!</p>`;
+            }
+
+            // Update status badges
+            const badgeMap = {
+                'gdpr': 'gdprStatus',
+                'wcag': 'wcagStatus',
+                'policy': 'policyStatus',
+                'security': 'securityStatus'
+            };
+            if (badgeMap[type]) {
+                document.getElementById(badgeMap[type]).textContent = `${score}%`;
+                document.getElementById(badgeMap[type]).style.color = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+            }
+
+            contentDiv.innerHTML = html;
+        }
+    }
+</script>
+</body>
+</html>

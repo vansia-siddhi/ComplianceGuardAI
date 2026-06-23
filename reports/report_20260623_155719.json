@@ -1,0 +1,123 @@
+{
+  "url": "https://codesdot.com/",
+  "scan_id": "20260623_155718",
+  "timestamp": "2026-06-23T15:57:18.895712",
+  "overall_score": 45.0,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 55,
+      "issues": [
+        {
+          "type": "privacy",
+          "severity": "high",
+          "message": "No privacy policy link found"
+        },
+        {
+          "type": "privacy",
+          "severity": "medium",
+          "message": "Cookie consent notice not found"
+        }
+      ]
+    },
+    "accessibility": {
+      "score": 0,
+      "issues": [
+        {
+          "type": "accessibility",
+          "severity": "high",
+          "message": "131 images missing alt text"
+        }
+      ]
+    },
+    "legal": {
+      "score": 55,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "high",
+          "message": "Terms of Service link not found"
+        },
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "No GDPR/CCPA compliance references found"
+        }
+      ]
+    },
+    "security": {
+      "score": 70,
+      "issues": [
+        {
+          "type": "security",
+          "severity": "medium",
+          "message": "Missing security headers: X-Frame-Options, X-Content-Type-Options, X-XSS-Protection"
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "type": "privacy",
+      "severity": "high",
+      "message": "No privacy policy link found"
+    },
+    {
+      "type": "privacy",
+      "severity": "medium",
+      "message": "Cookie consent notice not found"
+    },
+    {
+      "type": "accessibility",
+      "severity": "high",
+      "message": "131 images missing alt text"
+    },
+    {
+      "type": "legal",
+      "severity": "high",
+      "message": "Terms of Service link not found"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "No GDPR/CCPA compliance references found"
+    },
+    {
+      "type": "security",
+      "severity": "medium",
+      "message": "Missing security headers: X-Frame-Options, X-Content-Type-Options, X-XSS-Protection"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "privacy",
+      "priority": "high",
+      "message": "Add a comprehensive privacy policy with GDPR/CCPA compliance"
+    },
+    {
+      "category": "privacy",
+      "priority": "medium",
+      "message": "Implement cookie consent mechanism"
+    },
+    {
+      "category": "accessibility",
+      "priority": "high",
+      "message": "Add alt text to all images"
+    },
+    {
+      "category": "accessibility",
+      "priority": "medium",
+      "message": "Implement proper heading structure"
+    },
+    {
+      "category": "legal",
+      "priority": "high",
+      "message": "Add Terms of Service page"
+    },
+    {
+      "category": "legal",
+      "priority": "medium",
+      "message": "Add copyright notice and disclaimer"
+    }
+  ]
+}

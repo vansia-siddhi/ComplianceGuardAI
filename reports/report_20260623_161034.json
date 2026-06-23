@@ -1,0 +1,11 @@
+{
+  "url": "https://www.narolainfotech.com/",
+  "scan_id": "20260623_161031",
+  "timestamp": "2026-06-23T16:10:31.563389",
+  "overall_score": 0,
+  "status": "failed",
+  "categories": {},
+  "issues": [],
+  "recommendations": [],
+  "error": "Could not scrape website"
+}

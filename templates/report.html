@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report - ComplianceGuard AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>ComplianceGuard AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/compliance"><i class="fas fa-check-circle"></i> Compliance</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Report Content -->
+<section class="report-page">
+    <div class="container">
+        <div id="reportContent">
+            <div class="loading" style="text-align: center; padding: 60px;">
+                <i class="fas fa-spinner fa-spin" style="font-size: 3rem; color: #3498db;"></i>
+                <p style="color: var(--text-muted); margin-top: 20px;">Loading report...</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 ComplianceGuard AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    // Get report ID from URL
+    const reportId = window.location.pathname.split('/').pop();
+
+    async function loadReport() {
+        try {
+            const response = await fetch(`/api/report/${reportId}`);
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById('reportContent').innerHTML = `
+                        <div class="error" style="text-align: center; padding: 40px;">
+                            <i class="fas fa-exclamation-circle" style="font-size: 3rem; color: #e74c3c;"></i>
+                            <h3>Report Not Found</h3>
+                            <p>${data.error}</p>
+                            <a href="/dashboard" class="btn-primary" style="margin-top: 20px;">Go to Dashboard</a>
+                        </div>
+                    `;
+                return;
+            }
+
+            displayReport(data);
+        } catch (error) {
+            document.getElementById('reportContent').innerHTML = `
+                    <div class="error" style="text-align: center; padding: 40px;">
+                        <i class="fas fa-exclamation-circle" style="font-size: 3rem; color: #e74c3c;"></i>
+                        <h3>Error Loading Report</h3>
+                        <p>${error.message}</p>
+                        <a href="/dashboard" class="btn-primary" style="margin-top: 20px;">Go to Dashboard</a>
+                    </div>
+                `;
+        }
+    }
+
+    function displayReport(data) {
+        const score = data.overall_score || 0;
+        const scoreColor = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+        const status = score >= 80 ? '✅ Compliant' : score >= 60 ? '⚠️ Partially Compliant' : '❌ Non-Compliant';
+        const statusColor = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+
+        // Get counts
+        const totalIssues = data.total_issues || data.issues?.length || 0;
+        const highPriority = data.high_priority || 0;
+        const mediumPriority = data.medium_priority || 0;
+        const lowPriority = data.low_priority || 0;
+
+        let html = `
+        <div class="report-header">
+            <h1>Compliance Scan Report</h1>
+            <div class="report-meta">
+                <span><strong>URL:</strong> <a href="${data.url}" target="_blank">${data.url}</a></span>
+                <span><strong>Date:</strong> ${new Date(data.timestamp).toLocaleString()}</span>
+                <span><strong>Scan ID:</strong> ${data.scan_id}</span>
+            </div>
+        </div>
+
+        <div class="report-summary">
+            <div class="score-card" style="border-color: ${scoreColor};">
+                <div class="score-number" style="color: ${scoreColor};">${score}%</div>
+                <div class="score-label">Overall Compliance</div>
+                <div class="score-status" style="color: ${statusColor}; font-weight: 600; margin-top: 10px;">${status}</div>
+            </div>
+            <div class="stats-summary">
+                <div class="stat-item">
+                    <span class="stat-number">${totalIssues}</span>
+                    <span class="stat-label">Total Issues</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" style="color: #e74c3c;">${highPriority}</span>
+                    <span class="stat-label">High Priority</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" style="color: #f39c12;">${mediumPriority}</span>
+                    <span class="stat-label">Medium Priority</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" style="color: #2ecc71;">${lowPriority}</span>
+                    <span class="stat-label">Low Priority</span>
+                </div>
+            </div>
+        </div>
+    `;
+
+        const categories = data.categories || {};
+        for (const [key, value] of Object.entries(categories)) {
+            const catScore = value.score || 0;
+            const catColor = catScore >= 80 ? '#27ae60' : catScore >= 60 ? '#f39c12' : '#e74c3c';
+            const catStatus = catScore >= 80 ? '✅' : catScore >= 60 ? '⚠️' : '❌';
+
+            html += `
+                    <div class="category-item">
+                        <div class="category-header">
+                            <span class="category-name">${catStatus} ${key.charAt(0).toUpperCase() + key.slice(1)}</span>
+                            <span class="category-score" style="color: ${catColor};">${catScore}%</span>
+                        </div>
+                        <div class="category-bar">
+                            <div class="category-fill" style="width: ${catScore}%; background: ${catColor};"></div>
+                        </div>
+                        ${value.issues && value.issues.length > 0 ? `
+                            <div class="category-issues">
+                                <strong>Issues (${value.issues.length}):</strong>
+                                <ul>
+                                    ${value.issues.map(issue => `<li>${issue.severity ? (issue.severity === 'high' ? '🔴' : issue.severity === 'medium' ? '🟡' : '🟢') : '•'} ${issue.message}</li>`).join('')}
+                                </ul>
+                            </div>
+                        ` : '<p style="color: #27ae60; font-size: 0.9rem;">✅ No issues found</p>'}
+                    </div>
+                `;
+        }
+
+        html += `</div>`;
+
+        // Issues
+        if (data.issues && data.issues.length > 0) {
+            html += `
+                    <div class="report-issues">
+                        <h2>All Issues (${data.issues.length})</h2>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Category</th>
+                                    <th>Issue</th>
+                                    <th>Severity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${data.issues.map(issue => `
+                                    <tr>
+                                        <td>${issue.type || 'General'}</td>
+                                        <td>${issue.message}</td>
+                                        <td><span class="severity-badge ${issue.severity || 'low'}">${issue.severity || 'Low'}</span></td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+        }
+
+        // Recommendations
+        if (data.recommendations && data.recommendations.length > 0) {
+            html += `
+                    <div class="report-recommendations">
+                        <h2>Recommendations</h2>
+                        <ul>
+                            ${data.recommendations.map(rec => `
+                                <li>
+                                    <span class="rec-priority ${rec.priority || 'low'}">${rec.priority === 'high' ? '🔴' : rec.priority === 'medium' ? '🟡' : '🟢'}</span>
+                                    ${rec.message}
+                                    <span class="rec-category">(${rec.category})</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                `;
+        }
+
+        // Actions
+        html += `
+                <div class="report-actions">
+                    <a href="/dashboard" class="btn-secondary"><i class="fas fa-arrow-left"></i> Back to Dashboard</a>
+                    <a href="/api/export-pdf/${data.scan_id}" class="btn-primary"><i class="fas fa-file-pdf"></i> Download PDF</a>
+                    <a href="/" class="btn-secondary"><i class="fas fa-search"></i> New Scan</a>
+                </div>
+            `;
+
+        document.getElementById('reportContent').innerHTML = html;
+    }
+
+    loadReport();
+</script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+{
+  "url": "https://www.moontechnolabs.com/",
+  "scan_id": "20260623_162942",
+  "timestamp": "2026-06-23T16:29:42.205441",
+  "overall_score": 83.5,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 80,
+      "issues": [
+        {
+          "type": "privacy",
+          "severity": "medium",
+          "message": "Form collects email without privacy notice",
+          "category": "privacy"
+        },
+        {
+          "type": "privacy",
+          "severity": "medium",
+          "message": "Form collects email without privacy notice",
+          "category": "privacy"
+        }
+      ]
+    },
+    "accessibility": {
+      "score": 94,
+      "issues": [
+        {
+          "type": "accessibility",
+          "severity": "high",
+          "message": "2 images missing alt text",
+          "category": "accessibility"
+        }
+      ]
+    },
+    "legal": {
+      "score": 70,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "Disclaimer not found",
+          "category": "legal"
+        },
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "No GDPR/CCPA compliance references found",
+          "category": "legal"
+        }
+      ]
+    },
+    "security": {
+      "score": 90,
+      "issues": [
+        {
+          "type": "security",
+          "severity": "medium",
+          "message": "Missing security headers: X-XSS-Protection",
+          "category": "security"
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "type": "privacy",
+      "severity": "medium",
+      "message": "Form collects email without privacy notice",
+      "category": "privacy"
+    },
+    {
+      "type": "privacy",
+      "severity": "medium",
+      "message": "Form collects email without privacy notice",
+      "category": "privacy"
+    },
+    {
+      "type": "accessibility",
+      "severity": "high",
+      "message": "2 images missing alt text",
+      "category": "accessibility"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "Disclaimer not found",
+      "category": "legal"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "No GDPR/CCPA compliance references found",
+      "category": "legal"
+    },
+    {
+      "type": "security",
+      "severity": "medium",
+      "message": "Missing security headers: X-XSS-Protection",
+      "category": "security"
+    }
+  ],
+  "recommendations": [],
+  "total_issues": 6,
+  "high_priority": 1,
+  "medium_priority": 5,
+  "low_priority": 0
+}

@@ -1,0 +1,71 @@
+{
+  "url": "http://starbucks.com/",
+  "scan_id": "20260623_161746",
+  "timestamp": "2026-06-23T16:17:46.035454",
+  "overall_score": 83.8,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 100,
+      "issues": []
+    },
+    "accessibility": {
+      "score": 100,
+      "issues": []
+    },
+    "legal": {
+      "score": 85,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "Disclaimer not found"
+        }
+      ]
+    },
+    "security": {
+      "score": 50,
+      "issues": [
+        {
+          "type": "security",
+          "severity": "high",
+          "message": "Website not using HTTPS"
+        },
+        {
+          "type": "security",
+          "severity": "medium",
+          "message": "Missing security headers: X-Frame-Options, X-XSS-Protection"
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "Disclaimer not found"
+    },
+    {
+      "type": "security",
+      "severity": "high",
+      "message": "Website not using HTTPS"
+    },
+    {
+      "type": "security",
+      "severity": "medium",
+      "message": "Missing security headers: X-Frame-Options, X-XSS-Protection"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "security",
+      "priority": "medium",
+      "message": "Implement HTTPS with valid SSL certificate"
+    },
+    {
+      "category": "security",
+      "priority": "medium",
+      "message": "Add security headers (X-Frame-Options, X-XSS-Protection)"
+    }
+  ]
+}

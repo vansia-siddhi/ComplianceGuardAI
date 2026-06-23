@@ -1,0 +1,60 @@
+{
+  "url": "https://mcdindia.com/",
+  "scan_id": "20260623_160610",
+  "timestamp": "2026-06-23T16:06:10.164831",
+  "overall_score": 90.0,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 100,
+      "issues": []
+    },
+    "accessibility": {
+      "score": 75,
+      "issues": [
+        {
+          "type": "accessibility",
+          "severity": "high",
+          "message": "4 images missing alt text"
+        },
+        {
+          "type": "accessibility",
+          "severity": "medium",
+          "message": "Form element without label"
+        }
+      ]
+    },
+    "legal": {
+      "score": 85,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "No GDPR/CCPA compliance references found"
+        }
+      ]
+    },
+    "security": {
+      "score": 100,
+      "issues": []
+    }
+  },
+  "issues": [
+    {
+      "type": "accessibility",
+      "severity": "high",
+      "message": "4 images missing alt text"
+    },
+    {
+      "type": "accessibility",
+      "severity": "medium",
+      "message": "Form element without label"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "No GDPR/CCPA compliance references found"
+    }
+  ],
+  "recommendations": []
+}

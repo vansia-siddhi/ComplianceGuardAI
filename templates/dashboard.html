@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ComplianceGuard AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>ComplianceGuard AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard" class="active"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/compliance"><i class="fas fa-check-circle"></i> Compliance</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Dashboard Content -->
+<section class="dashboard">
+    <div class="container">
+        <h1>Dashboard</h1>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-globe"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="totalScans">0</span>
+                    <span class="stat-label">Total Scans</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: rgba(39, 174, 96, 0.15);"><i class="fas fa-check-circle" style="color: #27ae60;"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="compliantSites">0</span>
+                    <span class="stat-label">Compliant Sites</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: rgba(231, 76, 60, 0.15);"><i class="fas fa-exclamation-triangle" style="color: #e74c3c;"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="issuesFound">0</span>
+                    <span class="stat-label">Issues Found</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: rgba(52, 152, 219, 0.15);"><i class="fas fa-clock" style="color: #3498db;"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="avgScore">0%</span>
+                    <span class="stat-label">Average Score</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Scans -->
+        <div class="recent-scans">
+            <h2>Recent Scans</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>URL</th>
+                        <th>Score</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="scansTableBody">
+                    <tr>
+                        <td colspan="5" style="text-align: center; color: var(--text-muted); padding: 40px;">
+                            <i class="fas fa-inbox" style="font-size: 2rem; display: block; margin-bottom: 10px;"></i>
+                            No scans performed yet. Go to <a href="/" style="color: #3498db;">Home</a> to scan a website.
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 ComplianceGuard AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    // Load dashboard data
+    async function loadDashboard() {
+        try {
+            const response = await fetch('/api/reports');
+            const data = await response.json();
+
+            if (data.reports && data.reports.length > 0) {
+                const reports = data.reports;
+
+                // Update stats
+                document.getElementById('totalScans').textContent = reports.length;
+
+                let compliant = 0;
+                let totalScore = 0;
+                let totalIssues = 0;
+
+                // Populate table
+                const tbody = document.getElementById('scansTableBody');
+                tbody.innerHTML = '';
+
+                reports.forEach(report => {
+                    if (report.score >= 80) compliant++;
+                    totalScore += report.score;
+
+                    // Get issues count (we need to fetch full report)
+                    fetch(`/api/report/${report.id}`)
+                        .then(r => r.json())
+                        .then(data => {
+                            const issues = data.issues ? data.issues.length : 0;
+                            totalIssues += issues;
+                            document.getElementById('issuesFound').textContent = totalIssues;
+                        });
+
+                    const status = report.score >= 80 ? '✅ Compliant' : report.score >= 60 ? '⚠️ Partial' : '❌ Non-Compliant';
+                    const statusColor = report.score >= 80 ? '#27ae60' : report.score >= 60 ? '#f39c12' : '#e74c3c';
+
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                            <td><a href="${report.url}" target="_blank" style="color: #3498db; text-decoration: none;">${report.url}</a></td>
+                            <td><span style="font-weight: 700; color: ${statusColor};">${report.score}%</span></td>
+                            <td><span style="color: ${statusColor};">${status}</span></td>
+                            <td>${new Date(report.timestamp).toLocaleString()}</td>
+                            <td>
+                                <a href="/report/${report.id}" class="btn-small">View</a>
+                                <a href="/api/export-pdf/${report.id}" class="btn-small" style="background: #e74c3c;">PDF</a>
+                            </td>
+                        `;
+                    tbody.appendChild(row);
+                });
+
+                document.getElementById('compliantSites').textContent = compliant;
+                document.getElementById('avgScore').textContent = Math.round(totalScore / reports.length) + '%';
+            }
+        } catch (error) {
+            console.error('Error loading dashboard:', error);
+        }
+    }
+
+    loadDashboard();
+</script>
+</body>
+</html>

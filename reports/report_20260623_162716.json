@@ -1,0 +1,15 @@
+{
+  "url": "https://www.tcs.com/",
+  "scan_id": "20260623_162716",
+  "timestamp": "2026-06-23T16:27:16.208984",
+  "overall_score": 0,
+  "status": "failed",
+  "categories": {},
+  "issues": [],
+  "recommendations": [],
+  "total_issues": 0,
+  "high_priority": 0,
+  "medium_priority": 0,
+  "low_priority": 0,
+  "error": "Could not scrape website. The site may be blocking requests."
+}
