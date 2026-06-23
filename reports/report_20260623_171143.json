@@ -1,0 +1,113 @@
+{
+  "url": "https://www.microsoft.com/en-in",
+  "scan_id": "20260623_171143",
+  "timestamp": "2026-06-23T17:11:43.608426",
+  "overall_score": 70.0,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 85,
+      "issues": [
+        {
+          "type": "privacy",
+          "severity": "medium",
+          "message": "Cookie consent notice not found"
+        }
+      ]
+    },
+    "accessibility": {
+      "score": 85,
+      "issues": [
+        {
+          "type": "accessibility",
+          "severity": "high",
+          "message": "2 images missing alt text"
+        },
+        {
+          "type": "accessibility",
+          "severity": "medium",
+          "message": "Form element without label"
+        }
+      ]
+    },
+    "legal": {
+      "score": 40,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "high",
+          "message": "Terms of Service link not found"
+        },
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "Disclaimer not found"
+        },
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "No GDPR/CCPA compliance references found"
+        }
+      ]
+    },
+    "security": {
+      "score": 70,
+      "issues": [
+        {
+          "type": "security",
+          "severity": "medium",
+          "message": "Missing security headers: X-Frame-Options, X-Content-Type-Options, X-XSS-Protection"
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "type": "privacy",
+      "severity": "medium",
+      "message": "Cookie consent notice not found"
+    },
+    {
+      "type": "accessibility",
+      "severity": "high",
+      "message": "2 images missing alt text"
+    },
+    {
+      "type": "accessibility",
+      "severity": "medium",
+      "message": "Form element without label"
+    },
+    {
+      "type": "legal",
+      "severity": "high",
+      "message": "Terms of Service link not found"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "Disclaimer not found"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "No GDPR/CCPA compliance references found"
+    },
+    {
+      "type": "security",
+      "severity": "medium",
+      "message": "Missing security headers: X-Frame-Options, X-Content-Type-Options, X-XSS-Protection"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "legal",
+      "priority": "high",
+      "message": "Add Terms of Service page"
+    },
+    {
+      "category": "legal",
+      "priority": "medium",
+      "message": "Add copyright notice and disclaimer"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://www.e2msolutions.com/",
+  "scan_id": "20260623_165401",
+  "timestamp": "2026-06-23T16:54:01.798335",
+  "overall_score": 92.5,
+  "status": "completed",
+  "categories": {
+    "privacy": {
+      "score": 100,
+      "issues": []
+    },
+    "accessibility": {
+      "score": 100,
+      "issues": []
+    },
+    "legal": {
+      "score": 70,
+      "issues": [
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "Disclaimer not found",
+          "category": "legal"
+        },
+        {
+          "type": "legal",
+          "severity": "medium",
+          "message": "No GDPR/CCPA compliance references found",
+          "category": "legal"
+        }
+      ]
+    },
+    "security": {
+      "score": 100,
+      "issues": []
+    }
+  },
+  "issues": [
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "Disclaimer not found",
+      "category": "legal"
+    },
+    {
+      "type": "legal",
+      "severity": "medium",
+      "message": "No GDPR/CCPA compliance references found",
+      "category": "legal"
+    }
+  ],
+  "recommendations": [],
+  "total_issues": 2,
+  "high_priority": 0,
+  "medium_priority": 2,
+  "low_priority": 0
+}

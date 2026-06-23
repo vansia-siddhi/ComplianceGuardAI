@@ -299,7 +299,7 @@ if __name__ == '__main__':
     app.run(debug=debug, host='0.0.0.0', port=port)
 
 
-# In the /api/scan route, after getting results:
+    # In the /api/scan route, after getting results:
 
 # Ensure we have all fields
 if 'total_issues' not in results:

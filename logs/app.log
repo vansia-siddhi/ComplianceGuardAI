@@ -219,3 +219,275 @@
 2026-06-23 16:29:50,298 - werkzeug - INFO - 127.0.0.1 - - [23/Jun/2026 16:29:50] "GET /report/20260623_162942 HTTP/1.1" 200 -
 2026-06-23 16:29:50,336 - werkzeug - INFO - 127.0.0.1 - - [23/Jun/2026 16:29:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
 2026-06-23 16:29:50,394 - werkzeug - INFO - 127.0.0.1 - - [23/Jun/2026 16:29:50] "GET /api/report/20260623_162942 HTTP/1.1" 200 -
+2026-06-23 16:51:55,158 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-23 16:51:55,159 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-23 16:51:55,160 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 16:51:55,760 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 16:51:55,768 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 16:51:57,388 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:51:57] "GET / HTTP/1.1" 200 -
+2026-06-23 16:51:57,557 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:51:57] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-23 16:51:58,786 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:51:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-23 16:52:00,808 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:00] "GET /dashboard HTTP/1.1" 200 -
+2026-06-23 16:52:00,888 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:52:01,096 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/reports HTTP/1.1" 200 -
+2026-06-23 16:52:01,604 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_162942 HTTP/1.1" 200 -
+2026-06-23 16:52:01,635 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_162921 HTTP/1.1" 200 -
+2026-06-23 16:52:01,637 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_162716 HTTP/1.1" 200 -
+2026-06-23 16:52:01,640 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161746 HTTP/1.1" 200 -
+2026-06-23 16:52:01,645 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161738 HTTP/1.1" 200 -
+2026-06-23 16:52:01,650 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161732 HTTP/1.1" 200 -
+2026-06-23 16:52:01,685 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161533 HTTP/1.1" 200 -
+2026-06-23 16:52:01,741 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161455 HTTP/1.1" 200 -
+2026-06-23 16:52:01,789 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161034 HTTP/1.1" 200 -
+2026-06-23 16:52:01,790 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_161103 HTTP/1.1" 200 -
+2026-06-23 16:52:01,793 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_160928 HTTP/1.1" 200 -
+2026-06-23 16:52:01,809 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_160842 HTTP/1.1" 200 -
+2026-06-23 16:52:01,864 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_160820 HTTP/1.1" 200 -
+2026-06-23 16:52:01,906 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_160611 HTTP/1.1" 200 -
+2026-06-23 16:52:01,939 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_155855 HTTP/1.1" 200 -
+2026-06-23 16:52:01,940 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_155839 HTTP/1.1" 200 -
+2026-06-23 16:52:01,971 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:01] "GET /api/report/20260623_155719 HTTP/1.1" 200 -
+2026-06-23 16:52:03,831 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:03] "GET / HTTP/1.1" 200 -
+2026-06-23 16:52:03,910 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:52:27,998 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:52:27,998 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:52:28,592 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%, Issues: 2
+2026-06-23 16:52:28,593 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:28] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:52:31,251 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:31] "GET /report/20260623_165227 HTTP/1.1" 200 -
+2026-06-23 16:52:31,291 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:52:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:53:33,633 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:33] "GET /report/20260623_165227 HTTP/1.1" 200 -
+2026-06-23 16:53:33,709 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:53:37,790 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:53:37,790 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:53:37,921 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%, Issues: 2
+2026-06-23 16:53:37,923 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:37] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:53:39,376 - core.report_generator - INFO - PDF report generated: reports/report_20260623_165337.pdf
+2026-06-23 16:53:39,424 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:39] "GET /api/export-pdf/20260623_165337 HTTP/1.1" 200 -
+2026-06-23 16:53:53,348 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:53] "GET /compliance HTTP/1.1" 200 -
+2026-06-23 16:53:53,388 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:53:55,326 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:53:55,326 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:53:55,415 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:53:55,416 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:53:55,545 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%, Issues: 2
+2026-06-23 16:53:55,547 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:55] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:53:55,894 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%, Issues: 2
+2026-06-23 16:53:55,895 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:55] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:53:59,277 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:59] "GET / HTTP/1.1" 200 -
+2026-06-23 16:53:59,322 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:53:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:54:01,797 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:54:01,798 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:54:01,935 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%, Issues: 2
+2026-06-23 16:54:01,936 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:54:01] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:54:03,339 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:54:03] "GET /report/20260623_165401 HTTP/1.1" 200 -
+2026-06-23 16:54:03,426 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:54:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:55:35,120 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\compliance_engine.py', reloading
+2026-06-23 16:55:37,037 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 16:55:40,726 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 16:55:40,841 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 16:55:57,368 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\report_generator.py', reloading
+2026-06-23 16:55:57,853 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 16:55:59,677 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 16:55:59,680 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 16:56:05,213 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:56:05] "GET /report/20260623_165401 HTTP/1.1" 200 -
+2026-06-23 16:56:05,387 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:56:05] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-23 16:56:06,272 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:56:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-23 16:56:11,023 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:56:11,031 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:56:13,157 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%
+2026-06-23 16:56:13,174 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:56:13] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:56:14,955 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:56:14] "GET /report/20260623_165611 HTTP/1.1" 200 -
+2026-06-23 16:56:15,054 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:56:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:57:08,420 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\compliance_engine.py', reloading
+2026-06-23 16:57:08,701 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 16:57:09,942 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 16:57:09,945 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 16:57:30,133 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\report_generator.py', reloading
+2026-06-23 16:57:30,338 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 16:57:31,697 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 16:57:31,700 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 16:58:17,440 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-23 16:58:17,440 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-23 16:58:17,442 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 16:58:18,001 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 16:58:18,006 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 16:58:19,366 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:58:19] "GET / HTTP/1.1" 200 -
+2026-06-23 16:58:19,492 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:58:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 16:58:28,847 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:58:28,847 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 16:58:29,445 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%, Issues: 2
+2026-06-23 16:58:29,447 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:58:29] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 16:58:31,656 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:58:31] "GET /report/20260623_165828 HTTP/1.1" 200 -
+2026-06-23 16:58:42,380 - core.report_generator - INFO - PDF report generated: reports/report_20260623_165828.pdf
+2026-06-23 16:58:42,446 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 16:58:42] "GET /api/export-pdf/20260623_165828 HTTP/1.1" 200 -
+2026-06-23 17:00:05,173 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\app.py', reloading
+2026-06-23 17:00:05,529 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:00:08,289 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:00:08,294 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:00:19,401 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\compliance_engine.py', reloading
+2026-06-23 17:00:19,627 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:05:39,676 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-23 17:05:39,676 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-23 17:05:39,679 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:05:40,367 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:05:40,371 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:05:42,827 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:05:42] "GET / HTTP/1.1" 200 -
+2026-06-23 17:05:43,054 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:05:43] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-23 17:05:49,773 - __main__ - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 17:05:49,773 - core.compliance_engine - INFO - Starting compliance scan for: https://www.e2msolutions.com/
+2026-06-23 17:05:50,954 - core.compliance_engine - INFO - Scan completed for: https://www.e2msolutions.com/ - Score: 92.5%
+2026-06-23 17:05:50,956 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:05:50] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:05:52,980 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:05:52] "GET /report/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:05:53,026 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:05:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:05:53,158 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:05:53] "GET /api/report/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:06:03,248 - core.report_generator - INFO - PDF report generated: reports/report_20260623_170549.pdf
+2026-06-23 17:06:03,321 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:06:03] "GET /api/export-pdf/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:06:54,435 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\report_generator.py', reloading
+2026-06-23 17:06:54,921 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:06:55,912 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:06:55,916 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:07:09,486 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:09] "GET /report/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:07:09,632 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:09] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-23 17:07:09,664 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:09] "GET /api/report/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:07:10,273 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-23 17:07:10,762 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:10] "GET /dashboard HTTP/1.1" 200 -
+2026-06-23 17:07:10,796 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:07:11,059 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/reports HTTP/1.1" 200 -
+2026-06-23 17:07:11,378 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_165828 HTTP/1.1" 200 -
+2026-06-23 17:07:11,387 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_165401 HTTP/1.1" 200 -
+2026-06-23 17:07:11,389 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_165227 HTTP/1.1" 200 -
+2026-06-23 17:07:11,390 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_165611 HTTP/1.1" 200 -
+2026-06-23 17:07:11,393 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_165337 HTTP/1.1" 200 -
+2026-06-23 17:07:11,457 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_165355 HTTP/1.1" 200 -
+2026-06-23 17:07:11,491 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:07:11,529 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_162942 HTTP/1.1" 200 -
+2026-06-23 17:07:11,530 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_162921 HTTP/1.1" 200 -
+2026-06-23 17:07:11,549 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161746 HTTP/1.1" 200 -
+2026-06-23 17:07:11,549 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_162716 HTTP/1.1" 200 -
+2026-06-23 17:07:11,567 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161738 HTTP/1.1" 200 -
+2026-06-23 17:07:11,568 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161732 HTTP/1.1" 200 -
+2026-06-23 17:07:11,594 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161533 HTTP/1.1" 200 -
+2026-06-23 17:07:11,595 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161455 HTTP/1.1" 200 -
+2026-06-23 17:07:11,597 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161103 HTTP/1.1" 200 -
+2026-06-23 17:07:11,601 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_161034 HTTP/1.1" 200 -
+2026-06-23 17:07:11,622 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_160928 HTTP/1.1" 200 -
+2026-06-23 17:07:11,625 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_160842 HTTP/1.1" 200 -
+2026-06-23 17:07:11,634 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_160820 HTTP/1.1" 200 -
+2026-06-23 17:07:11,648 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_160611 HTTP/1.1" 200 -
+2026-06-23 17:07:11,654 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_155855 HTTP/1.1" 200 -
+2026-06-23 17:07:11,661 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_155839 HTTP/1.1" 200 -
+2026-06-23 17:07:11,664 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:11] "GET /api/report/20260623_155719 HTTP/1.1" 200 -
+2026-06-23 17:07:58,097 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:58] "GET / HTTP/1.1" 200 -
+2026-06-23 17:07:58,172 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:07:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:08:00,645 - __main__ - INFO - Starting compliance scan for: https://nexuslinkservices.com/
+2026-06-23 17:08:00,646 - core.compliance_engine - INFO - Starting compliance scan for: https://nexuslinkservices.com/
+2026-06-23 17:08:01,657 - core.compliance_engine - WARNING - Failed to fetch https://nexuslinkservices.com/: Status 403
+2026-06-23 17:08:01,661 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:08:01] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:08:22,079 - __main__ - INFO - Starting compliance scan for: https://www.addwebsolution.com/
+2026-06-23 17:08:22,079 - core.compliance_engine - INFO - Starting compliance scan for: https://www.addwebsolution.com/
+2026-06-23 17:08:22,768 - core.compliance_engine - WARNING - Failed to fetch https://www.addwebsolution.com/: Status 429
+2026-06-23 17:08:22,772 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:08:22] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:11:43,607 - __main__ - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:11:43,608 - core.compliance_engine - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:11:45,087 - core.compliance_engine - INFO - Scan completed for: https://www.microsoft.com/en-in - Score: 70.0%
+2026-06-23 17:11:45,090 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:11:45] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:11:47,110 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:11:47] "GET /report/20260623_171143 HTTP/1.1" 200 -
+2026-06-23 17:11:47,167 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:11:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:11:49,263 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:11:49] "GET /api/report/20260623_171143 HTTP/1.1" 200 -
+2026-06-23 17:11:54,319 - core.report_generator - INFO - PDF report generated: reports/report_20260623_171143.pdf
+2026-06-23 17:11:54,320 - core.report_generator - INFO - PDF report generated: reports/report_20260623_171143.pdf
+2026-06-23 17:11:54,447 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:11:54] "GET /api/export-pdf/20260623_171143 HTTP/1.1" 200 -
+2026-06-23 17:11:54,447 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:11:54] "GET /api/export-pdf/20260623_171143 HTTP/1.1" 200 -
+2026-06-23 17:12:34,251 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\compliance_engine.py', reloading
+2026-06-23 17:12:34,630 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:12:36,024 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:12:36,034 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:12:49,928 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\core\\report_generator.py', reloading
+2026-06-23 17:12:50,105 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:12:50,938 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:12:50,942 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:13:02,574 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ComplianceGuardAI\\app.py', reloading
+2026-06-23 17:13:02,682 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:13:03,813 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:13:03,817 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:14:03,806 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-23 17:14:03,807 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-23 17:14:03,809 - werkzeug - INFO -  * Restarting with stat
+2026-06-23 17:14:04,475 - werkzeug - WARNING -  * Debugger is active!
+2026-06-23 17:14:04,479 - werkzeug - INFO -  * Debugger PIN: 868-364-331
+2026-06-23 17:14:06,559 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:06] "GET / HTTP/1.1" 200 -
+2026-06-23 17:14:06,705 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:06] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-23 17:14:19,090 - __main__ - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:14:19,090 - core.compliance_engine - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:14:19,718 - core.compliance_engine - INFO - Scan completed for: https://www.microsoft.com/en-in - Score: 71.0%, Issues: 7
+2026-06-23 17:14:19,721 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:19] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:14:20,954 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:20] "GET /report/20260623_171419 HTTP/1.1" 200 -
+2026-06-23 17:14:21,002 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:14:21,128 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:21] "GET /api/report/20260623_171419 HTTP/1.1" 200 -
+2026-06-23 17:14:25,575 - core.report_generator - INFO - PDF report generated: reports/report_20260623_171419.pdf
+2026-06-23 17:14:25,605 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:25] "GET /api/export-pdf/20260623_171419 HTTP/1.1" 200 -
+2026-06-23 17:14:58,775 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:58] "GET / HTTP/1.1" 200 -
+2026-06-23 17:14:58,837 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:14:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:15:03,311 - __main__ - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:15:03,312 - core.compliance_engine - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:15:03,455 - core.compliance_engine - INFO - Scan completed for: https://www.microsoft.com/en-in - Score: 71.0%, Issues: 7
+2026-06-23 17:15:03,457 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:15:03] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:17:52,684 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:52] "GET /dashboard HTTP/1.1" 200 -
+2026-06-23 17:17:52,735 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:17:52,900 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:52] "GET /api/reports HTTP/1.1" 200 -
+2026-06-23 17:17:53,395 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_171503 HTTP/1.1" 200 -
+2026-06-23 17:17:53,400 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_170822 HTTP/1.1" 200 -
+2026-06-23 17:17:53,404 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_170800 HTTP/1.1" 200 -
+2026-06-23 17:17:53,443 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_171143 HTTP/1.1" 200 -
+2026-06-23 17:17:53,450 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_171419 HTTP/1.1" 200 -
+2026-06-23 17:17:53,463 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_170549 HTTP/1.1" 200 -
+2026-06-23 17:17:53,467 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_165828 HTTP/1.1" 200 -
+2026-06-23 17:17:53,531 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_165611 HTTP/1.1" 200 -
+2026-06-23 17:17:53,544 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_165401 HTTP/1.1" 200 -
+2026-06-23 17:17:53,551 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_165355 HTTP/1.1" 200 -
+2026-06-23 17:17:53,561 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_165337 HTTP/1.1" 200 -
+2026-06-23 17:17:53,564 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_165227 HTTP/1.1" 200 -
+2026-06-23 17:17:53,580 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_162921 HTTP/1.1" 200 -
+2026-06-23 17:17:53,581 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_162942 HTTP/1.1" 200 -
+2026-06-23 17:17:53,583 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_162716 HTTP/1.1" 200 -
+2026-06-23 17:17:53,597 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161746 HTTP/1.1" 200 -
+2026-06-23 17:17:53,612 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161738 HTTP/1.1" 200 -
+2026-06-23 17:17:53,632 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161732 HTTP/1.1" 200 -
+2026-06-23 17:17:53,633 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161533 HTTP/1.1" 200 -
+2026-06-23 17:17:53,650 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161455 HTTP/1.1" 200 -
+2026-06-23 17:17:53,656 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161034 HTTP/1.1" 200 -
+2026-06-23 17:17:53,658 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_161103 HTTP/1.1" 200 -
+2026-06-23 17:17:53,665 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_160928 HTTP/1.1" 200 -
+2026-06-23 17:17:53,667 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_160842 HTTP/1.1" 200 -
+2026-06-23 17:17:53,680 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_160820 HTTP/1.1" 200 -
+2026-06-23 17:17:53,694 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_160611 HTTP/1.1" 200 -
+2026-06-23 17:17:53,696 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_155855 HTTP/1.1" 200 -
+2026-06-23 17:17:53,699 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_155839 HTTP/1.1" 200 -
+2026-06-23 17:17:53,715 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:17:53] "GET /api/report/20260623_155719 HTTP/1.1" 200 -
+2026-06-23 17:18:25,854 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:18:25] "GET / HTTP/1.1" 200 -
+2026-06-23 17:18:25,920 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:18:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:18:36,576 - __main__ - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:18:36,577 - core.compliance_engine - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:18:36,721 - core.compliance_engine - INFO - Scan completed for: https://www.microsoft.com/en-in - Score: 71.0%, Issues: 7
+2026-06-23 17:18:36,723 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:18:36] "POST /api/scan HTTP/1.1" 200 -
+2026-06-23 17:18:38,024 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:18:38] "GET /report/20260623_171836 HTTP/1.1" 200 -
+2026-06-23 17:18:38,059 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:18:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:18:38,119 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:18:38] "GET /api/report/20260623_171836 HTTP/1.1" 200 -
+2026-06-23 17:20:36,934 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:20:36] "GET /compliance HTTP/1.1" 200 -
+2026-06-23 17:20:37,006 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:20:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-23 17:20:46,633 - __main__ - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:20:46,634 - core.compliance_engine - INFO - Starting compliance scan for: https://www.microsoft.com/en-in
+2026-06-23 17:20:46,802 - core.compliance_engine - INFO - Scan completed for: https://www.microsoft.com/en-in - Score: 71.0%, Issues: 7
+2026-06-23 17:20:46,805 - werkzeug - INFO - 192.168.29.51 - - [23/Jun/2026 17:20:46] "POST /api/scan HTTP/1.1" 200 -
